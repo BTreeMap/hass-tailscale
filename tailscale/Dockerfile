@@ -20,7 +20,7 @@ ARG IPTABLES_VERSION="1.8.13-r0"
 ARG NGINX_VERSION="1.30.8-r2"
 
 # renovate: datasource=github-releases depName=tailscale packageName=tailscale/tailscale versioning=loose extractVersion=^v(?<version>.*)$
-ARG TAILSCALE_VERSION="1.104.7"
+ARG TAILSCALE_VERSION="1.106.4"
 
 RUN \
     apk add --no-cache \
